@@ -3,6 +3,9 @@ from llm import ask_llm_stream, ask_llm_json
 from prompts import SYSTEM_PROMPT, JSON_SYSTEM_PROMPT
 from agent import run_agent
 
+st.set_page_config(page_title="我的本地 AI 助手")
+st.title("我的本地 AI 助手")
+
 mode = st.sidebar.radio("回复模式", ["流式对话", "JSON 结构化", "成绩分析 Agent"])
 
 if "messages" not in st.session_state:
